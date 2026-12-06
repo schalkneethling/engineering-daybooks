@@ -1,0 +1,17 @@
+{
+  "name": "engineering-daybooks",
+  "description": "The engineering-daybooks plugin for Claude Code.",
+  "owner": {
+    "name": "Schalk Neethling",
+    "url": "https://schalkneethling.com"
+  },
+  "plugins": [
+    {
+      "name": "engineering-daybooks",
+      "source": "./",
+      "description": "Keep an engineering daybook in Markdown (built for Obsidian): automatic session pointers, quick notes, and an end-of-day look-back that learns what is worth keeping.",
+      "category": "productivity",
+      "tags": ["daybook", "journal", "obsidian", "reflection"]
+    }
+  ]
+}

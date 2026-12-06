@@ -1,0 +1,17 @@
+{
+  "description": "Records a pointer to each Claude Code session in today's daybook note.",
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/session-end.mjs"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

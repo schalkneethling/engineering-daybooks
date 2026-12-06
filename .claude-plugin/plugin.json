@@ -1,0 +1,22 @@
+{
+  "name": "engineering-daybooks",
+  "displayName": "Engineering Daybooks",
+  "version": "0.1.0",
+  "description": "Keep an engineering daybook in Markdown (built for Obsidian): automatic session pointers, quick notes, and an end-of-day look-back that learns what is worth keeping.",
+  "author": {
+    "name": "Schalk Neethling",
+    "url": "https://schalkneethling.com"
+  },
+  "homepage": "https://github.com/schalkneethling/engineering-daybooks",
+  "repository": "https://github.com/schalkneethling/engineering-daybooks",
+  "license": "MIT",
+  "keywords": ["daybook", "journal", "obsidian", "reflection", "notes"],
+  "userConfig": {
+    "daybook_dir": {
+      "type": "directory",
+      "title": "Daybook folder",
+      "description": "Folder for daily daybook notes, for example a folder inside your Obsidian vault. Created if it does not exist.",
+      "required": true
+    }
+  }
+}
